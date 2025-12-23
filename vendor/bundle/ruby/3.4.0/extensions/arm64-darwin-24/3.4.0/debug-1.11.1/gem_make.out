@@ -1,0 +1,19 @@
+current directory: /Users/hideharu.saito/work/private/inertia-handson/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+/Users/hideharu.saito/.anyenv/envs/rbenv/versions/3.4.4/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/hideharu.saito/work/private/inertia-handson/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251224-31566-rkg2yd sitelibdir\=./.gem.20251224-31566-rkg2yd clean
+
+current directory: /Users/hideharu.saito/work/private/inertia-handson/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251224-31566-rkg2yd sitelibdir\=./.gem.20251224-31566-rkg2yd
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.bundle
+
+current directory: /Users/hideharu.saito/work/private/inertia-handson/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251224-31566-rkg2yd sitelibdir\=./.gem.20251224-31566-rkg2yd install
+/opt/homebrew/opt/coreutils/libexec/gnubin/install -c -m 0755 debug.bundle ./.gem.20251224-31566-rkg2yd/debug
+
+current directory: /Users/hideharu.saito/work/private/inertia-handson/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251224-31566-rkg2yd sitelibdir\=./.gem.20251224-31566-rkg2yd clean

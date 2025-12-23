@@ -1,0 +1,37 @@
+@use 'sass:color';
+
+// Sass 変数
+$primary: #2563eb;
+$secondary: #64748b;
+$background: #f8fafc;
+$border-radius: 0.5rem;
+$transition-speed: 0.2s;
+
+// CSS 変数にマッピング（テーマ切り替え用）
+:root {
+  --color-primary: #{$primary};
+  --color-secondary: #{$secondary};
+  --color-background: #{$background};
+}
+
+// ミックスイン
+@mixin hover-lift {
+  transition: transform $transition-speed ease, box-shadow $transition-speed ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+}
+
+// ユーティリティクラス
+.card-hover {
+  @include hover-lift;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, $primary, color.adjust($primary, $lightness: 20%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

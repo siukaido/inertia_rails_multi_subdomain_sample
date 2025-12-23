@@ -1,0 +1,18 @@
+current directory: /Users/hideharu.saito/work/private/inertia-handson/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+/Users/hideharu.saito/.anyenv/envs/rbenv/versions/3.4.4/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/hideharu.saito/work/private/inertia-handson/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251224-31566-hcp7ov sitelibdir\=./.gem.20251224-31566-hcp7ov clean
+
+current directory: /Users/hideharu.saito/work/private/inertia-handson/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251224-31566-hcp7ov sitelibdir\=./.gem.20251224-31566-hcp7ov
+compiling cruby.c
+linking shared-object skiptrace/internal/cruby.bundle
+
+current directory: /Users/hideharu.saito/work/private/inertia-handson/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251224-31566-hcp7ov sitelibdir\=./.gem.20251224-31566-hcp7ov install
+/opt/homebrew/opt/coreutils/libexec/gnubin/install -c -m 0755 cruby.bundle ./.gem.20251224-31566-hcp7ov/skiptrace/internal
+
+current directory: /Users/hideharu.saito/work/private/inertia-handson/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251224-31566-hcp7ov sitelibdir\=./.gem.20251224-31566-hcp7ov clean
